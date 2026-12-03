@@ -5,6 +5,9 @@ Writes the one-line joke below to entry.txt in the output directory
 (MAKEFUN_OUTPUT_DIR when set, otherwise /output). The text is embedded
 as a constant so the program never depends on the working directory.
 v1: tournament champion among seven authored candidates.
+v2: final text after head-to-head defence — two later revisions were
+judged against this line in both A/B orders and both lost, so the
+champion line stands as the final entry.
 """
 
 import os
